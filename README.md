@@ -1,1 +1,12 @@
-# data-modules
+[![Coverage Status](https://coveralls.io/repos/ingadhoc//badge.png?branch=19.0)](https://coveralls.io/r/ingadhoc/?branch=19.0)
+[![Code Climate](https://codeclimate.com/github/ingadhoc//badges/gpa.svg)](https://codeclimate.com/github/ingadhoc/)
+
+# ADHOC Data Modules
+
+Odoo app store listings for Adhoc products
+
+----
+
+<img alt="ADHOC" src="http://fotos.subefotos.com/83fed853c1e15a8023b86b2b22d6145bo.png" />
+**Adhoc SA** - www.adhoc.com.ar
+.
